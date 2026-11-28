@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cahier Numérique : télécharger</title>
+<meta name="description" content="Cahier Numérique : gestion de votre commerce (maquis, grossiste, quincaillerie) sur Android et Windows. Essai gratuit de 14 jours.">
+<style>
+  :root { --papier:#F7F5F0; --encre:#1F2328; --encre-douce:#5B6470; --vert:#2E7D4F; --vert-clair:#E6F2EA; --blanc:#FFFFFF; --ligne:#E2DED4; --or:#B7791F; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --papier:#16191D; --encre:#EDEFF2; --encre-douce:#A3ACB8; --vert:#4CAF76; --vert-clair:#1E3327; --blanc:#20252B; --ligne:#343B44; --or:#E0A84F; } }
+  :root[data-theme="dark"] { --papier:#16191D; --encre:#EDEFF2; --encre-douce:#A3ACB8; --vert:#4CAF76; --vert-clair:#1E3327; --blanc:#20252B; --ligne:#343B44; --or:#E0A84F; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--papier); color:var(--encre); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height:1.5; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 16px; }
+  header { padding: 40px 0 16px; text-align:center; }
+  .logo { font-size: 30px; font-weight: 800; letter-spacing: -0.3px; }
+  .hero { text-align:center; padding: 24px 0 32px; }
+  .hero h1 { font-size: 32px; line-height:1.2; margin: 0 0 12px; }
+  .hero p { color: var(--encre-douce); font-size: 17px; margin: 0 auto; max-width: 620px; }
+  .boutons { display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin-top: 24px; }
+  .btn { display:inline-flex; align-items:center; gap:8px; padding: 14px 22px; border-radius: 14px; text-decoration:none; font-weight:700; font-size:16px; border:2px solid var(--vert); color: var(--vert); background: var(--blanc); min-width: 240px; justify-content:center; }
+  .btn.principal { background: var(--vert); color:#fff; }
+  .btn[aria-disabled="true"] { opacity:.5; pointer-events:none; border-style:dashed; }
+  .petit { font-size: 13px; color: var(--encre-douce); margin-top: 8px; text-align:center; }
+  section { margin: 36px 0; }
+  h2 { font-size: 22px; margin: 0 0 14px; }
+  .cartes { display:grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+  .carte { background: var(--blanc); border:1px solid var(--ligne); border-radius: 16px; padding: 18px; }
+  .carte .prix { font-size: 22px; font-weight: 800; margin: 6px 0 2px; }
+  .carte .duree { color: var(--encre-douce); font-size: 14px; }
+  .carte h3 { margin: 0; font-size: 17px; }
+  ol.etapes { padding-left: 20px; margin: 0; }
+  ol.etapes li { margin: 8px 0; }
+  .note { background: var(--vert-clair); border-radius: 14px; padding: 14px 16px; font-size: 15px; }
+  .contact { text-align:center; }
+  footer { border-top:1px solid var(--ligne); padding: 24px 0 40px; text-align:center; color: var(--encre-douce); font-size: 14px; }
+  @media (max-width: 480px) { .hero h1 { font-size: 26px; } .btn { min-width: 0; width: 100%; } }
+</style>
+</head>
+<body>
+<header class="wrap"><div class="logo">📒 Cahier Numérique</div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <h1>Gérez votre commerce depuis votre téléphone ou votre ordinateur</h1>
+    <p>Ventes, stock, crédits clients, manquants et rapports de fin de session, pour les maquis, les grossistes en boissons et les quincailleries.</p>
+    <div class="boutons">
+      <a class="btn principal" href="https://github.com/LouisZEBA/cahier-numerique-build/releases/download/apk-v24.139/CahierNumerique.apk" download>📱 Télécharger pour Android</a>
+      <a class="btn" href="https://github.com/LouisZEBA/cahier-numerique-build/releases/download/windows-v24.139/CahierNumerique-Windows.zip" download>💻 Télécharger pour Windows</a>
+    </div>
+    <div class="boutons">
+      <span class="btn" aria-disabled="true">▶ Bientôt sur Google Play</span>
+    </div>
+    <p class="petit">Essai gratuit de 14 jours, sans clé, sans engagement.</p>
+  </div>
+
+  <section>
+    <h2>Installer sur Android</h2>
+    <ol class="etapes">
+      <li>Touchez <strong>Télécharger pour Android</strong>.</li>
+      <li>Ouvrez le fichier téléchargé. Si le téléphone le demande, autorisez l'installation depuis ce site (Paramètres &gt; Installer des applications inconnues).</li>
+      <li>Ouvrez <strong>Cahier Numérique</strong>, choisissez votre secteur et commencez. L'essai de 14 jours démarre au premier lancement.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Installer sur Windows</h2>
+    <ol class="etapes">
+      <li>Touchez <strong>Télécharger pour Windows</strong> : un fichier <em>CahierNumerique-Windows.zip</em> est téléchargé.</li>
+      <li>Faites un clic droit sur le fichier, puis <strong>Extraire tout</strong>.</li>
+      <li>Ouvrez le dossier extrait et lancez l'application <em>Cahier Numérique</em>.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Abonnement</h2>
+    <div class="cartes">
+      <div class="carte"><h3>Mensuel</h3><div class="prix">4 000 XOF</div><div class="duree">1 mois</div></div>
+      <div class="carte"><h3>Trimestriel</h3><div class="prix">13 000 XOF</div><div class="duree">3 mois</div></div>
+      <div class="carte"><h3>Semestriel</h3><div class="prix">26 000 XOF</div><div class="duree">6 mois</div></div>
+      <div class="carte"><h3>Annuel</h3><div class="prix">45 000 XOF</div><div class="duree">12 mois</div></div>
+    </div>
+    <p class="note" style="margin-top:14px">Payez par Mobile Money, puis envoyez-nous la preuve sur WhatsApp : nous vous renvoyons votre clé de licence.</p>
+  </section>
+
+  <section class="contact">
+    <h2>Une question ?</h2>
+    <p>Écrivez-nous sur WhatsApp.</p>
+    <div class="boutons">
+      <a class="btn" href="https://wa.me/22670386814?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20Cahier%20Num%C3%A9rique." target="_blank" rel="noopener">💬 WhatsApp : +226 70 38 68 14</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Cahier Numérique · LoZE Digital Solution · Burkina Faso</div>
+</footer>
+</body>
+</html>
